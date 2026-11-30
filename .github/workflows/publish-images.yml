@@ -57,7 +57,7 @@ jobs:
             short_description: "EHR Risk Framework Angular workbench (research/education only)"
     steps:
       - name: Checkout
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
 
       - name: Require Docker Hub secrets
         run: |
